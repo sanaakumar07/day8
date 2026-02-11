@@ -1,15 +1,19 @@
-//
-//  main.c
-//  day8
-//
-//  Created by Sanaa Kumar on 11/02/26.
-//
-
-#include <stdlib.h>
 #include <stdio.h>
 
-int main(int argc, const char * argv[]) {
-    // insert code here...
-    printf("Hello, World!\n");
-    return EXIT_SUCCESS;
+long long power(int a,int b)
+{
+if(b==0)
+return 1;
+return a*power(a,b-1);
 }
+
+int main(void)
+{
+int a,b;
+scanf("%d%d",&a,&b);
+
+printf("%lld",power(a,b));
+
+return 0;
+}
+
